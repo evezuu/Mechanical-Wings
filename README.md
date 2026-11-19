@@ -2,9 +2,9 @@
 ## Overview
 <img width="3280" height="2104" alt="Flared Wing VIew with Plumage" src="https://github.com/user-attachments/assets/d2336272-a8de-428a-95fd-bb5984053684" />  
 
-Hello! I'm making motorized wings for Outpost, which is a hardware hackathon hosted by Hack Club. These will be on display at Open Sauce 2026! I made these because I've always found wings to be such a cool thing to wear, even when they're purely cosmetic. Having a pair of wings that I can wear would be really cool, especially if they're able to have some sort of movement.  
+Hello! I'm making motorized wings that move using a remote! I made these because I've always found wings to be such a cool thing to wear, even when they're purely cosmetic. Having a pair of wings that I can wear would be really cool, especially if they're able to have some sort of movement.  
 
-The base design for these was taken from Willow Creative. I studied and heavily referenced her build log at https://willowcreativ.com/build-logs/build-log-animatronic-wings/ to figure out how to make these. Her work is genuinely incredible, and even replicating it took me a while to figure out. I did look around at other tutorials just to get an idea on how other people made their own wings.  
+I looked around at several tutorials to get an idea on how other people made their own wings. The base design for these wings were a culmination of tutorials that specifically positioned linear actuators at the bottom of their wings. I thought that those types of designs would work best for what I envisioned as they lift the full wing up rather than only a portion of it. They also support large wings, which is what I want to build!
 
 ## Project Description
 This project is a wearable set of motorized animatronic wings. It has a wearable backpack-mounted frame, and it's designed to open and close using two synchorized 12V linear actuators that are controlled by a wireless remote. The frame is constructed from lightweight PVC tubing and ABS plastic, which makes it durable and also light enough for me to have it on my back and carry it around. It uses a rechargeable 12V battery to power the whole thing.  
@@ -40,15 +40,19 @@ The electrical components will then be mounted onto the frame and connected to t
 Once the mechanical and electrical systems are working correctly, the outer wing covering and decorative elements will be added. A lot of feathers will be attached onto my frame using wire. These will be tested carefully since additional weight can affect the movement and performance of the mechanism.
 
 ## Additions I may add to this design.
-I am on a time constraint for this project, since I need it done before the 14th. However, I will try my best to incorporate some additional things in this design.
+I had several ideas for this design that I would have loved to include in the actual design! However, I had to make sure that the stuff I add didn't hinder my ability to actually wear the wings due to weight, which is why these are "extras".
 
 <img width="864" height="555" alt="image" src="https://github.com/user-attachments/assets/ede94309-88f7-4836-ab00-aa9bddd1f7e5" />
 
-This is the first thing I'd add. I want to make the structure of the wings a bit different by adding a bottom portion to it too. As the wing flares out, these portions would slant, creating a really cool silhouette.
+This is the first thing I thought of adding. I wanted to make the structure of the wings a bit different by adding a bottom portion to it too. As the wing flares out, these portions would slant, creating a really cool silhouette!
+
+I've always been fascinated by the different types of wings depicted in media, and it would be amazing to have two pairs of wings in my project!
 
 <img width="533" height="401" alt="Flared wing with addition (1)" src="https://github.com/user-attachments/assets/87dda4a9-602d-4044-8e2f-f3d5639135a7" />
 
-I'd also like to see if I could add a wing decoration for my eyes that can turn towards and away from my face, but I'll probably try to do that after the event.
+I was also thinking of making different types of feather covers (some that are ombres, some that can change color, etc), but I unfortunately do not have the storage for this in my house.
+
+In the future, I'll see if I could add a wing decoration for my eyes that can turn towards and away from my face! This would probably be a whole separate project though, depending how I go about it.
 
 ## What I Learned
 I learned a lot about the design process in hardware through this project, especially in regards to mechanical sketches. I figured out how to accurately display my project to others and I also learned about the motions behind it. This section will be updated a lot more once I finish my build.  
