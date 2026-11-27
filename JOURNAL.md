@@ -108,7 +108,17 @@ I took about 1.5 hours to make a list of everything I needed. This took me a lon
 
 Finding all of the items and where I could get them from took me around 3.5 hours. I had to compare and contrast a lot of brands when trying to buy tools while also looking for the cheapest items. Finding materials was also hard because a lot of them shipped too late, so I had to settle with questionable items. I didn't have much trouble buying electronics, but buying things like cloth took me a long time to figure out.
 
-Refer to my BOM to see all of the stuff I had to find. It'll tell you why this took so long.
+Below are pictures of the list + the version history to show how long it took!
+
+<img width="304" height="428" alt="image" src="https://github.com/user-attachments/assets/b4ff3fc5-8256-4cfe-b4f4-94da0cccde2f" />
+<img width="535" height="516" alt="image" src="https://github.com/user-attachments/assets/93b0037f-22ae-4d96-a273-31830b8e8f5b" />
+<img width="539" height="421" alt="image" src="https://github.com/user-attachments/assets/b89e12a0-7cd0-4340-bd70-a8a592bc2c32" />
+<img width="309" height="535" alt="image" src="https://github.com/user-attachments/assets/1136c95d-9218-4940-bc63-24e62ee25f9b" />
+<img width="295" height="443" alt="image" src="https://github.com/user-attachments/assets/bfcc334c-da38-4c31-a16c-8404d0cca817" />
+<img width="306" height="452" alt="image" src="https://github.com/user-attachments/assets/a9a838c7-ebf8-4e80-88b7-cad0c7d5c482" />
+
+
+
 
 ## Final Design Summary + Additional Concepts (3.5 hours)
 
